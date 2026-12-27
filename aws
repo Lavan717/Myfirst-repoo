@@ -1,0 +1,9 @@
+Here's a quick sample table you can copy into Excel, SQL, or Python, plus a few places to grab larger real-world datasets.
+
+order_id	date	region	category	units	revenue_usd
+1001	2026-12-01	South	Accessories	3	89.97
+1002	2026-12-02	West	Electronics	1	349.00
+1003	2026-12-03	North	Home	2	118.50
+1004	2026-12-04	East	Accessories	5	124.75
+1005	2026-12-05	South	Electronics	2	598.00
+:wq
